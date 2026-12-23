@@ -1,7 +1,7 @@
 # Uploads and available files
 
 <!-- BEGIN GENERATED: oiko.py catalog -->
-22 files uploaded, 21 waiting.
+22 files uploaded, 27 waiting.
 
 ### Bar2_p4 (6)
 
@@ -13,6 +13,17 @@
 | 268 | Bar2_p4 primary CAGE peaks 2026-11 | `BAR2P4_prim.CAGE_broad_tss_clusters.bed` | 2.9 MB | `2635e18280c4ed1d2db65b0fca5c31e1` | uploaded 2026-12-23 |
 | 266 | Bar2_p4 primary genes EGAPx 2026-11 | `BAR2P4_prim.utr.gff3` | 65.3 MB | `6454fe60631525b73adc604a05953e2c` | uploaded 2026-12-23 |
 | 267 | Bar2_p4 primary proteins EGAPx 2026-11 | `BAR2P4_prim.utr.proteins.fasta` | 8.9 MB | `4786c5678bdb5c313799d54b3f24b038` | uploaded 2026-12-23 |
+
+### CNEs_pairwise_2026-12 (6)
+
+| ID | Name | File | Size | MD5 | Status |
+|---:|---|---|---:|---|---|
+|  | Bar2_p4 CNEs 96 pairwise density | `Bar2_p4_CNE_density_pairwise_96.bigWig` | 377.3 KB | `3c9126b9ee08efc5f0f0db0615a0fd65` | waiting: the site refuses bigWig uploads |
+|  | Bar2_p4 CNEs 96 pairwise regions | `Bar2_p4_CNEs_pairwise_96.bed` | 332.4 KB | `e16cdceeab1742f2bc7d6eedf9ed14b8` | waiting: upload |
+|  | I69 CNEs 96 pairwise density | `I69_CNE_density_pairwise_96.bigWig` | 423.3 KB | `f72d478acb68df8a54637b14a8a141cb` | waiting: the site refuses bigWig uploads |
+|  | I69 CNEs 96 pairwise regions | `I69_CNEs_pairwise_96.bed` | 331.0 KB | `09f05fa317e3f0d023ea9b440efc14c9` | waiting: upload |
+|  | O10 CNEs 96 pairwise density | `O10_CNE_density_pairwise_96.bigWig` | 385.4 KB | `2b21ae823029bf2347447e6d004b426f` | waiting: the site refuses bigWig uploads |
+|  | O10 CNEs 96 pairwise regions | `O10_CNEs_pairwise_96.bed` | 332.8 KB | `fd5c6d176e49f0a13c433ab9a9901968` | waiting: upload |
 
 ### GRBs_2026-12 (3)
 
