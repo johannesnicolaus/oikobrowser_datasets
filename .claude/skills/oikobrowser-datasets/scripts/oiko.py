@@ -5,10 +5,14 @@
   oiko.py catalog                      refresh datasets/ (public) and private/ (lab-private)
   oiko.py upload data/BATCH/manifest.json         check only, sends nothing
   oiko.py upload data/BATCH/manifest.json --go    reserve, transfer, confirm
+  oiko.py index DATASET_ID ID,gene_name,description    gene search index on chosen attributes
+  oiko.py log                          list every file in the data/ manifests in datasets/UPLOADS.md
 
 Token: $OIKOBROWSER_AGENT_TOKEN, else ~/.config/oikobrowser/token. Standard library and curl only.
 """
 import collections
+import datetime
+import hashlib
 import json
 import os
 import pathlib
@@ -216,6 +220,7 @@ def upload(manifest_path, go):
                 call("confirm_upload", {"dataset_id": entry["dataset_id"],
                                         "file_size": request["file_size"]})
             entry["done"] = True
+            entry["uploaded"] = datetime.date.today().isoformat()
             save()
         extra = {k: item[k] for k in ("description", "tags", "category") if k in item}
         if extra and entry.get("metadata") != extra:
@@ -225,12 +230,64 @@ def upload(manifest_path, go):
         print(f"done: dataset {entry['dataset_id']}  {item['name']}")
 
 
+# ---------- upload log ----------
+
+def md5(path):
+    digest = hashlib.md5()
+    with open(path, "rb") as handle:
+        for block in iter(lambda: handle.read(1 << 22), b""):
+            digest.update(block)
+    return digest.hexdigest()
+
+
+def log():
+    """Public log: name, file, size, MD5 and status only. No descriptions, bucket paths or users."""
+    out, count = [], collections.Counter()
+    for folder in sorted(p for p in (ROOT / "data").iterdir() if p.is_dir()):
+        rows = []
+        for manifest_path in sorted(folder.glob("manifest*.json")):
+            if manifest_path.name.endswith(".state.json"):
+                continue
+            manifest = json.loads(manifest_path.read_text())
+            state_path = manifest_path.with_suffix(".state.json")
+            state = json.loads(state_path.read_text())["files"] if state_path.exists() else {}
+            for item in manifest["files"]:
+                path, entry = folder / item["file"], state.get(item["file"], {})
+                done = entry.get("done")
+                count["uploaded" if done else "waiting"] += 1
+                status = (f"uploaded {entry['uploaded']}" if done
+                          else "waiting: " + manifest.get("waiting_for", "upload"))
+                rows.append((item["name"], f"| {entry['dataset_id'] if done else ''} | {cell(item['name'])} "
+                             f"| `{cell(item['file'])}` | {size(path.stat().st_size)} | `{md5(path)}` | {status} |"))
+        if rows:
+            out += [f"### {folder.name} ({len(rows)})", "",
+                    "| ID | Name | File | Size | MD5 | Status |", "|---:|---|---|---:|---|---|"]
+            out += [row for _, row in sorted(rows)] + [""]
+    head = [f"{count['uploaded']} files uploaded, {count['waiting']} waiting.", ""]
+    write_block(ROOT / "datasets/UPLOADS.md", "Uploads and available files", "\n".join(head + out))
+    print(dict(count))
+
+
+def index(dataset_id, attributes):
+    """Same job as prepare_index, but with a choice of attributes, which the MCP tool does not offer."""
+    request = urllib.request.Request(
+        f"https://oikobrowser.com/api/datasets/{int(dataset_id)}/build-annotation-search-index/",
+        json.dumps({"attributes": attributes.split(",")}).encode(),
+        {"Authorization": "Bearer " + token(), "Content-Type": "application/json"})
+    with urllib.request.urlopen(request, timeout=120) as response:
+        print(json.dumps(json.load(response), indent=2))
+
+
 if __name__ == "__main__":
     args = sys.argv[1:]
     if args[:1] == ["call"] and len(args) in (2, 3):
         print(json.dumps(call(args[1], json.loads(args[2]) if len(args) == 3 else {}), indent=2))
     elif args == ["catalog"]:
         catalog()
+    elif args == ["log"]:
+        log()
+    elif args[:1] == ["index"] and len(args) == 3:
+        index(args[1], args[2])
     elif args[:1] == ["upload"] and len(args) in (2, 3) and args[2:] in ([], ["--go"]):
         upload(args[1], len(args) == 3)
     else:

@@ -3,9 +3,9 @@
   "files": [
     {
       "file": "example_tailbud_REP1.forward.bigWig",
-      "name": "RNAseq - example tailbud REP1 forward",
+      "name": "I69 RNA-seq tailbud REP1 forward",
       "description": "What it is, where the sample came from, how it was processed.",
-      "tags": ["RNA-seq", "tailbud"],
+      "tags": ["rna-seq", "signal", "ryukyu", "tailbud", "current"],
       "scientific_metadata": {
         "sample": "tailbud",
         "assay": "RNA-seq",
