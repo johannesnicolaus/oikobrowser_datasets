@@ -1,18 +1,26 @@
 # Uploads and available files
 
 <!-- BEGIN GENERATED: oiko.py catalog -->
-19 files uploaded, 21 waiting.
+22 files uploaded, 21 waiting.
 
 ### Bar2_p4 (6)
 
 | ID | Name | File | Size | MD5 | Status |
 |---:|---|---|---:|---|---|
-| 269 | Bar2_p4 GRBs 2026-10 | `bar_grb.gff3` | 10.4 KB | `d1551eeed0e951d7ff8f4043006b66bd` | uploaded 2026-12-23 |
+| 269 | Bar2_p4 GRBs 2026-10 | `bar_grb.gff3` | 10.4 KB | `d1551eeed0e951d7ff8f4043006b66bd` | uploaded 2026-12-23, superseded by 286 |
 | 265 | Bar2_p4 Hi-C tailbud REP1 | `Bar2_p4_HiC_tailbud_REP1.hic` | 21.9 MB | `efd4400b25638d043d907ec97b8a2cd5` | uploaded 2026-12-23 |
 | 270 | Bar2_p4 Hi-C tailbud REP2 | `Bar2_p4_HiC_tailbud_REP2.hic` | 12.7 MB | `9018b530888cac193b414af3edab4ffe` | uploaded 2026-12-23 |
 | 268 | Bar2_p4 primary CAGE peaks 2026-11 | `BAR2P4_prim.CAGE_broad_tss_clusters.bed` | 2.9 MB | `2635e18280c4ed1d2db65b0fca5c31e1` | uploaded 2026-12-23 |
 | 266 | Bar2_p4 primary genes EGAPx 2026-11 | `BAR2P4_prim.utr.gff3` | 65.3 MB | `6454fe60631525b73adc604a05953e2c` | uploaded 2026-12-23 |
 | 267 | Bar2_p4 primary proteins EGAPx 2026-11 | `BAR2P4_prim.utr.proteins.fasta` | 8.9 MB | `4786c5678bdb5c313799d54b3f24b038` | uploaded 2026-12-23 |
+
+### GRBs_2026-12 (3)
+
+| ID | Name | File | Size | MD5 | Status |
+|---:|---|---|---:|---|---|
+| 286 | Bar2_p4 GRBs 2026-12 | `Bar2_p4_GRBs_2026-12.gff3` | 50.1 KB | `c68cf963e22b6c25e0fd77b22b6962f2` | uploaded 2026-12-23 |
+| 284 | I69 GRBs 2026-12 | `I69_GRBs_2026-12.gff3` | 42.3 KB | `873a4023dc0dc61d55c1e23212f7dfd3` | uploaded 2026-12-23 |
+| 285 | O10 GRBs 2026-12 | `O10_GRBs_2026-12.gff3` | 47.5 KB | `d983f80942b12ad8135c2053f06579ce` | uploaded 2026-12-23 |
 
 ### I69 (3)
 
@@ -34,7 +42,7 @@
 |  | O10 CUT&Tag tailbud H3K27ac mean | `O10_CUTandTag_tailbud_H3K27ac_mean.bigWig` | 12.4 MB | `e8330f90d0017c925802509c7365383e` | waiting: the site refuses bigWig uploads |
 |  | O10 CUT&Tag tailbud H3K27me3 mean | `O10_CUTandTag_tailbud_H3K27me3_mean.bigWig` | 30.0 MB | `473812109f78fb90899b95d47e30a87a` | waiting: the site refuses bigWig uploads |
 |  | O10 CUT&Tag tailbud H3K4me3 mean | `O10_CUTandTag_tailbud_H3K4me3_mean.bigWig` | 23.4 MB | `02ed133d112da6c10bd4aed0ee519579` | waiting: the site refuses bigWig uploads |
-| 272 | O10 GRBs | `osa_grb.gff3` | 10.4 KB | `55a8d27eeedb033b04a66a8f6511ae52` | uploaded 2026-12-23 |
+| 272 | O10 GRBs | `osa_grb.gff3` | 10.4 KB | `55a8d27eeedb033b04a66a8f6511ae52` | uploaded 2026-12-23, superseded by 285 |
 |  | O10 RNA-seq 32-cell forward mean | `O10_RNAseq_32-cell_forward_mean.bigWig` | 12.3 MB | `bdbb7ab8aadbe4575afc8923004afbe3` | waiting: the site refuses bigWig uploads |
 |  | O10 RNA-seq 32-cell reverse mean | `O10_RNAseq_32-cell_reverse_mean.bigWig` | 12.1 MB | `fa5f1be5ce1f4c4ec80655f0a21a5cc9` | waiting: the site refuses bigWig uploads |
 |  | O10 RNA-seq egg forward mean | `O10_RNAseq_egg_forward_mean.bigWig` | 11.9 MB | `79cf63cde41c17fd8bb43d6180675a71` | waiting: the site refuses bigWig uploads |

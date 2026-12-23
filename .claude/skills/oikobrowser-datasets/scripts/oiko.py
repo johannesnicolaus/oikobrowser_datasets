@@ -257,6 +257,8 @@ def log():
                 count["uploaded" if done else "waiting"] += 1
                 status = (f"uploaded {entry['uploaded']}" if done
                           else "waiting: " + manifest.get("waiting_for", "upload"))
+                if "superseded_by" in item:
+                    status += f", superseded by {item['superseded_by']}"
                 rows.append((item["name"], f"| {entry['dataset_id'] if done else ''} | {cell(item['name'])} "
                              f"| `{cell(item['file'])}` | {size(path.stat().st_size)} | `{md5(path)}` | {status} |"))
         if rows:

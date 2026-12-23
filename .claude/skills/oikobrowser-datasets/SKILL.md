@@ -65,7 +65,7 @@ Uploading only stores a file. It does not align, quantify or call peaks.
 
 Tested on 2026-12-23:
 
-- **bigWig: refused.** `confirm_upload` answers "File content does not match expected format" for valid files, as `.bigWig` and as `.bw`. The site must fix this check. Do not disguise the files to get past it.
+- **bigWig: refused.** `confirm_upload` answers "File content does not match expected format" for valid files, as `.bigWig`, `.bw` and `.bigwig`. The site must fix this check. Do not disguise the files to get past it.
 - `.hic` becomes a Hi-C track; `.gff3` and `.bed` become feature tracks.
 - `genome_assembly` cannot be changed after the upload, so register a new assembly before uploading its tracks. Agent credentials cannot register assemblies or synteny maps.
 - Proteomes are uploaded without an assembly, like the existing ones.
