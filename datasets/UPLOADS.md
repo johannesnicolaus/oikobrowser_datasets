@@ -1,7 +1,7 @@
 # Uploads and available files
 
 <!-- BEGIN GENERATED: oiko.py catalog -->
-25 files uploaded, 24 waiting.
+26 files uploaded, 27 waiting.
 
 ### Bar2_p4 (6)
 
@@ -76,4 +76,18 @@
 | 276 | O10 primary CAGE peaks 2026-11 | `O10_prim.CAGE_broad_tss_clusters.bed` | 1.9 MB | `1ffd022ad160c8f64e21dc3578aa55c9` | uploaded 2026-12-23 |
 | 282 | O10 primary genes EGAPx 2026-11 | `O10_prim.utr.gff3` | 84.5 MB | `a03fe2298d62e5081deb6beb5c8c6fa1` | uploaded 2026-12-23 |
 | 280 | O10 primary proteins EGAPx 2026-11 | `O10_prim.utr.proteins.fasta` | 9.8 MB | `f179919cd754ac911d95a5f18539b0b9` | uploaded 2026-12-23 |
+
+### O10_liftoff (1)
+
+| ID | Name | File | Size | MD5 | Status |
+|---:|---|---|---:|---|---|
+| 290 | O10 liftoff Norway gene models | `odioica_norway_to_osao10_gene_models.gff3` | 61.7 MB | `50c6a144c36fab8c39cc6961bcd56e21` | uploaded 2026-12-23 |
+
+### OSKA2016v1.9 (3)
+
+| ID | Name | File | Size | MD5 | Status |
+|---:|---|---|---:|---|---|
+|  | OSKA2016v1.9 liftoff Norway gene models | `norway_to_osa_gene_models_polished.gff3` | 46.0 MB | `dc983d22d08fc00e79d38ee1eb3c0077` | waiting: the OSKA2016v1.9 assembly is not registered on the site |
+|  | OSKA2016v1.9 proteome alignment Ciona intestinalis | `Cint_UP000008144___OSKA2016v1.9.01.m2m_aln.gff` | 9.2 MB | `58e3003d16c2b5231a3933c0d8c40dde` | waiting: the OSKA2016v1.9 assembly is not registered on the site |
+|  | OSKA2016v1.9 proteome alignment Oikopleura dioica | `Odio_UP000001307___OSKA2016v1.9.01.m2m_aln.gff` | 16.4 MB | `b3a1e8ae07b66b3594a9c63ef39a158c` | waiting: the OSKA2016v1.9 assembly is not registered on the site |
 <!-- END GENERATED -->
