@@ -87,7 +87,7 @@
 
 | ID | Name | File | Size | MD5 | Status |
 |---:|---|---|---:|---|---|
-|  | OSKA2016v1.9 liftoff Norway gene models | `norway_to_osa_gene_models_polished.gff3` | 46.0 MB | `dc983d22d08fc00e79d38ee1eb3c0077` | waiting: the OSKA2016v1.9 assembly is not registered on the site |
-|  | OSKA2016v1.9 proteome alignment Ciona intestinalis | `Cint_UP000008144___OSKA2016v1.9.01.m2m_aln.gff` | 9.2 MB | `58e3003d16c2b5231a3933c0d8c40dde` | waiting: the OSKA2016v1.9 assembly is not registered on the site |
-|  | OSKA2016v1.9 proteome alignment Oikopleura dioica | `Odio_UP000001307___OSKA2016v1.9.01.m2m_aln.gff` | 16.4 MB | `b3a1e8ae07b66b3594a9c63ef39a158c` | waiting: the OSKA2016v1.9 assembly is not registered on the site |
+|  | OSKA2016v1.9 liftoff Norway gene models | `norway_to_osa_gene_models_polished.gff3` | 46.0 MB | `dc983d22d08fc00e79d38ee1eb3c0077` | waiting: skipped for now, no upload planned |
+|  | OSKA2016v1.9 proteome alignment Ciona intestinalis | `Cint_UP000008144___OSKA2016v1.9.01.m2m_aln.gff` | 9.2 MB | `58e3003d16c2b5231a3933c0d8c40dde` | waiting: skipped for now, no upload planned |
+|  | OSKA2016v1.9 proteome alignment Oikopleura dioica | `Odio_UP000001307___OSKA2016v1.9.01.m2m_aln.gff` | 16.4 MB | `b3a1e8ae07b66b3594a9c63ef39a158c` | waiting: skipped for now, no upload planned |
 <!-- END GENERATED -->
