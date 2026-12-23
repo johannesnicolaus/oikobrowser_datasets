@@ -1,0 +1,13 @@
+# Allowlist: only descriptions and Claude skills may reach GitHub (this repo is public).
+# Everything else in this folder (data, manifests, credentials) stays on the bucket.
+*
+!*/
+!.gitignore
+!/README.md
+!/datasets/**/*.md
+!/.claude/skills/**/SKILL.md
+!/.claude/skills/**/scripts/*.py
+!/.claude/skills/**/templates/*.md
+!/.claude/skills/**/templates/*.json
+/data/
+/private/

@@ -1,0 +1,20 @@
+{
+  "genome_assembly": "OKI.I69",
+  "files": [
+    {
+      "file": "example_tailbud_REP1.forward.bigWig",
+      "name": "RNAseq - example tailbud REP1 forward",
+      "description": "What it is, where the sample came from, how it was processed.",
+      "tags": ["RNA-seq", "tailbud"],
+      "scientific_metadata": {
+        "sample": "tailbud",
+        "assay": "RNA-seq",
+        "role": "signal",
+        "condition": "",
+        "replicate": "1",
+        "strand": "forward",
+        "normalization": ""
+      }
+    }
+  ]
+}
