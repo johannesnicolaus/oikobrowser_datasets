@@ -1,7 +1,7 @@
 # Uploads and available files
 
 <!-- BEGIN GENERATED: oiko.py catalog -->
-22 files uploaded, 27 waiting.
+25 files uploaded, 24 waiting.
 
 ### Bar2_p4 (6)
 
@@ -19,11 +19,11 @@
 | ID | Name | File | Size | MD5 | Status |
 |---:|---|---|---:|---|---|
 |  | Bar2_p4 CNEs 96 pairwise density | `Bar2_p4_CNE_density_pairwise_96.bigWig` | 377.3 KB | `3c9126b9ee08efc5f0f0db0615a0fd65` | waiting: the site refuses bigWig uploads |
-|  | Bar2_p4 CNEs 96 pairwise regions | `Bar2_p4_CNEs_pairwise_96.bed` | 332.4 KB | `e16cdceeab1742f2bc7d6eedf9ed14b8` | waiting: upload |
+| 289 | Bar2_p4 CNEs 96 pairwise regions | `Bar2_p4_CNEs_pairwise_96.bed` | 332.4 KB | `e16cdceeab1742f2bc7d6eedf9ed14b8` | uploaded 2026-12-23 |
 |  | I69 CNEs 96 pairwise density | `I69_CNE_density_pairwise_96.bigWig` | 423.3 KB | `f72d478acb68df8a54637b14a8a141cb` | waiting: the site refuses bigWig uploads |
-|  | I69 CNEs 96 pairwise regions | `I69_CNEs_pairwise_96.bed` | 331.0 KB | `09f05fa317e3f0d023ea9b440efc14c9` | waiting: upload |
+| 287 | I69 CNEs 96 pairwise regions | `I69_CNEs_pairwise_96.bed` | 331.0 KB | `09f05fa317e3f0d023ea9b440efc14c9` | uploaded 2026-12-23 |
 |  | O10 CNEs 96 pairwise density | `O10_CNE_density_pairwise_96.bigWig` | 385.4 KB | `2b21ae823029bf2347447e6d004b426f` | waiting: the site refuses bigWig uploads |
-|  | O10 CNEs 96 pairwise regions | `O10_CNEs_pairwise_96.bed` | 332.8 KB | `fd5c6d176e49f0a13c433ab9a9901968` | waiting: upload |
+| 288 | O10 CNEs 96 pairwise regions | `O10_CNEs_pairwise_96.bed` | 332.8 KB | `fd5c6d176e49f0a13c433ab9a9901968` | uploaded 2026-12-23 |
 
 ### GRBs_2026-12 (3)
 
