@@ -45,7 +45,7 @@ Lowercase. Use one tag from each group that applies.
 |---|---|
 | `ryukyu` | Okinawa and Amami: I69, ITO41, I01, I25, KUM-M3, M2F1, AMA-15 |
 | `north-pacific` | Mainland Japan: O10, Ala_R77, AOM1, AOM5, HIM8, NAG1, OSK42, SHIB10 |
-| `europe` | Bar2_p4, BAR12 |
+| `europe` | Bar2_p4, BAR12, OdB3 (Norway) |
 
 ## Stage or tissue
 
